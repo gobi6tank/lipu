@@ -1,0 +1,9 @@
+{
+  "name": "青埔力璞棧 社區平台",
+  "short_name": "力璞棧",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#F4F5F1",
+  "theme_color": "#0E7C66",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
